@@ -1,0 +1,13 @@
+{
+  "name": "zaikan-mcp-tester",
+  "version": "0.1.0",
+  "description": "Zero-dependency connectivity and tool diagnostic script for Streamable HTTP MCP servers (defaults to zaikan).",
+  "type": "module",
+  "bin": {
+    "zaikan-mcp-check": "./check.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
